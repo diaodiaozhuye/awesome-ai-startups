@@ -5,10 +5,10 @@
   "description": "Generate endless blog posts effortlessly with AI.",
   "product_type": "app",
   "category": "ai-writing-content",
-  "status": "active",
+  "status": "deprecated",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-11-29T16:53:00Z",
+    "last_updated": "2026-11-30T21:19:42Z",
     "provenance": {
       "name": {
         "source": "theresanaiforthat",
@@ -179,9 +179,9 @@
         "updated_at": "2026-02-20"
       }
     },
-    "url_consecutive_failures": 2,
+    "url_consecutive_failures": 3,
     "url_status": 502,
-    "url_last_checked": "2026-11-29T16:53:00Z"
+    "url_last_checked": "2026-11-30T20:58:14Z"
   },
   "sources": [
     {
