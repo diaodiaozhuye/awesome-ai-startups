@@ -49440,7 +49440,7 @@
       "product_type": "app",
       "category": "ai-audio-music",
       "open_source": false,
-      "status": "active",
+      "status": "deprecated",
       "company_name": "AgentVoice",
       "company_url": "https://www.agentvoice.com",
       "country": null,
@@ -112114,7 +112114,8 @@
         "Photo & Video",
         "Music",
         "Graphics & Design",
-        "Entertainment"
+        "Entertainment",
+        "Utilities"
       ],
       "keywords": [
         "Boom AI: AI Video Generator",
