@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "provenance": {
       "name": {
         "source": "aibot",
@@ -234,6 +234,11 @@
       "url": "https://apps.apple.com/us/app/replit-vibe-code-with-ai-fast/id1614022293?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-05-27"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/replit-ai-for-work/id1614022293?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-04"
     }
   ],
   "description_zh": "知名在线编程IDE Replit推出的AI编程助手",
