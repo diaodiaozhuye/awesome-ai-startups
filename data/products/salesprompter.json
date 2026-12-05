@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "provenance": {
       "name": {
         "source": "theresanaiforthat",
@@ -74,7 +74,7 @@
         "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-12-04"
+        "updated_at": "2026-12-05"
       },
       "use_cases": {
         "source": "llm-batch-combined",
@@ -953,6 +953,11 @@
       "url": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-03-28"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/ai-for-everyday-ask-ai-chat/id6820482505?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-05"
     }
   ],
   "company": {
@@ -1643,7 +1648,7 @@
     "ZU"
   ],
   "app_store": {
-    "apple_store_url": "https://apps.apple.com/app/id6477489729",
-    "rating": 4.7
+    "apple_store_url": "https://apps.apple.com/app/id6820482505",
+    "rating": 0.0
   }
 }
