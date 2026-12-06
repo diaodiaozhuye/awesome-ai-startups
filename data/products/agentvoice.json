@@ -8,7 +8,7 @@
   "status": "deprecated",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-05T16:56:14Z",
+    "last_updated": "2026-12-06T16:55:47Z",
     "provenance": {
       "name": {
         "source": "theresanaiforthat",
@@ -173,9 +173,9 @@
         "updated_at": "2026-02-20"
       }
     },
-    "url_consecutive_failures": 6,
+    "url_consecutive_failures": 7,
     "url_status": 503,
-    "url_last_checked": "2026-12-05T16:56:14Z"
+    "url_last_checked": "2026-12-06T16:55:47Z"
   },
   "sources": [
     {

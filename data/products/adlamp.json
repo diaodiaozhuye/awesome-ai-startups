@@ -8,7 +8,7 @@
   "status": "deprecated",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-05T16:53:57Z",
+    "last_updated": "2026-12-06T16:53:46Z",
     "provenance": {
       "name": {
         "source": "toolify",
@@ -179,9 +179,9 @@
         "updated_at": "2026-02-20"
       }
     },
-    "url_consecutive_failures": 270,
+    "url_consecutive_failures": 271,
     "url_status": 0,
-    "url_last_checked": "2026-12-05T16:53:57Z"
+    "url_last_checked": "2026-12-06T16:53:46Z"
   },
   "sources": [
     {
