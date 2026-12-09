@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-02-20",
+    "last_updated": "2026-12-09",
     "provenance": {
       "name": {
         "source": "theresanaiforthat",
@@ -71,10 +71,10 @@
         "updated_at": "2026-02-16"
       },
       "tags": {
-        "source": "aibot",
+        "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-02-16"
+        "updated_at": "2026-12-09"
       },
       "use_cases": {
         "source": "llm-batch-combined",
@@ -95,10 +95,10 @@
         "updated_at": "2026-02-17"
       },
       "platforms": {
-        "source": "llm-batch-combined",
-        "tier": 3,
-        "confidence": 0.5,
-        "updated_at": "2026-02-20"
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-09"
       },
       "target_audience": {
         "source": "llm-batch-combined",
@@ -171,6 +171,30 @@
         "tier": 3,
         "confidence": 0.5,
         "updated_at": "2026-02-20"
+      },
+      "pricing.model": {
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-09"
+      },
+      "pricing.has_free_tier": {
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-09"
+      },
+      "release_date": {
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-09"
+      },
+      "supported_languages": {
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-09"
       }
     }
   },
@@ -184,6 +208,11 @@
       "url": "https://ai-bot.cn/favorites/ai-programming-tools/",
       "source_name": "aibot",
       "scraped_at": "2026-02-16"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/kilo-code-code-with-ai-agents/id6761193135?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-09"
     }
   ],
   "company": {
@@ -198,7 +227,8 @@
   "tags": [
     "Code reviews",
     "code reviews",
-    "ai-programming-tools"
+    "ai-programming-tools",
+    "Productivity"
   ],
   "use_cases": [
     "Code reviews",
@@ -224,7 +254,8 @@
   ],
   "platforms": [
     "web",
-    "api"
+    "api",
+    "ios"
   ],
   "target_audience": [
     "developers",
@@ -249,5 +280,99 @@
   "modalities": [
     "code",
     "text"
-  ]
+  ],
+  "pricing": {
+    "model": "free",
+    "has_free_tier": true
+  },
+  "release_date": "2026-06-28",
+  "supported_languages": [
+    "AF",
+    "SQ",
+    "AM",
+    "AR",
+    "HY",
+    "AZ",
+    "EU",
+    "BE",
+    "BN",
+    "BS",
+    "BG",
+    "MY",
+    "KM",
+    "CA",
+    "HR",
+    "CS",
+    "DA",
+    "NL",
+    "EN",
+    "ET",
+    "FI",
+    "FR",
+    "GL",
+    "KA",
+    "DE",
+    "EL",
+    "GU",
+    "HT",
+    "HA",
+    "HE",
+    "HI",
+    "HU",
+    "IS",
+    "IG",
+    "ID",
+    "GA",
+    "IT",
+    "JA",
+    "KN",
+    "KK",
+    "KO",
+    "LO",
+    "LV",
+    "LT",
+    "MK",
+    "MG",
+    "MS",
+    "ML",
+    "MT",
+    "MI",
+    "MR",
+    "MN",
+    "NE",
+    "NB",
+    "OR",
+    "OM",
+    "PS",
+    "FA",
+    "PL",
+    "PT",
+    "PA",
+    "RO",
+    "RU",
+    "SR",
+    "ZH",
+    "SI",
+    "SK",
+    "SL",
+    "SO",
+    "ES",
+    "SW",
+    "SV",
+    "TA",
+    "TE",
+    "TH",
+    "TR",
+    "UK",
+    "UR",
+    "UZ",
+    "VI",
+    "CY",
+    "YO",
+    "ZU"
+  ],
+  "app_store": {
+    "apple_store_url": "https://apps.apple.com/app/id6761193135",
+    "rating": 4.7
+  }
 }
