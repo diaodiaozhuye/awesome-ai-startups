@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-09T23:05:46Z",
+    "last_updated": "2026-12-11T01:05:28Z",
     "provenance": {
       "name": {
         "source": "toolify",
@@ -197,9 +197,9 @@
         "updated_at": "2026-02-20"
       }
     },
-    "url_consecutive_failures": 1,
+    "url_consecutive_failures": 2,
     "url_status": 0,
-    "url_last_checked": "2026-12-09T23:05:46Z"
+    "url_last_checked": "2026-12-11T01:05:28Z"
   },
   "sources": [
     {

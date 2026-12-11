@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-11-04",
+    "last_updated": "2026-12-11",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -231,6 +231,11 @@
       "url": "https://apps.apple.com/us/app/replit-vibe-code-with-ai-fast/id1614022293?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-05-14"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/replit-ai-for-work/id1614022293?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-11"
     }
   ],
   "company": {
