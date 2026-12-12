@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-11-06",
+    "last_updated": "2026-12-12",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -232,6 +232,11 @@
       "url": "https://apps.apple.com/us/app/zeta-ai-chat-story-play/id1619030760?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-07-09"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/zeta-ai-story-chat/id1619030760?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-12"
     }
   ],
   "company": {
@@ -263,7 +268,7 @@
   "release_date": "2022-05-30",
   "app_store": {
     "apple_store_url": "https://apps.apple.com/app/id1619030760",
-    "rating": 4.7
+    "rating": 4.6
   },
   "keywords": [
     "zeta — AI Chat, Live Stories",
