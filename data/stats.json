@@ -120,11 +120,11 @@
   "by_status": [
     {
       "label": "active",
-      "count": 22274
+      "count": 22272
     },
     {
       "label": "deprecated",
-      "count": 251
+      "count": 253
     }
   ],
   "by_tag_dimension": {

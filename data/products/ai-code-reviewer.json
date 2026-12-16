@@ -8,7 +8,7 @@
   "status": "deprecated",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-16T03:40:16Z",
+    "last_updated": "2026-12-16T18:50:49Z",
     "provenance": {
       "name": {
         "source": "aibot",
@@ -173,9 +173,9 @@
         "updated_at": "2026-02-20"
       }
     },
-    "url_consecutive_failures": 280,
+    "url_consecutive_failures": 281,
     "url_status": 0,
-    "url_last_checked": "2026-12-16T03:40:16Z"
+    "url_last_checked": "2026-12-16T18:50:49Z"
   },
   "sources": [
     {
