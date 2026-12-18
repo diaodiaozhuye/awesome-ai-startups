@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-10-27",
+    "last_updated": "2026-12-18",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -74,7 +74,7 @@
         "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-10-23"
+        "updated_at": "2026-12-18"
       },
       "supported_languages": {
         "source": "app_store",
@@ -237,6 +237,11 @@
       "url": "https://apps.apple.com/us/app/goon-ai-character-ai-chat/id6808542323?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-10-23"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/prompt-x-copy-and-paste/id6753229624?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-18"
     }
   ],
   "company": {
@@ -251,7 +256,8 @@
   "tags": [
     "Graphics & Design",
     "Games",
-    "Entertainment"
+    "Entertainment",
+    "Utilities"
   ],
   "supported_languages": [
     "AR",
@@ -278,8 +284,8 @@
   },
   "release_date": "2023-04-12",
   "app_store": {
-    "apple_store_url": "https://apps.apple.com/app/id6446395373",
-    "rating": 4.5
+    "apple_store_url": "https://apps.apple.com/app/id6753229624",
+    "rating": 5.0
   },
   "keywords": [
     "AI Painting: Generate Art Girl",
