@@ -1,0 +1,22 @@
+{
+  "slug": "nexior",
+  "name": "Nexior",
+  "product_url": "https://studio.acedata.cloud/",
+  "repository_url": "https://github.com/AceDataCloud/Nexior",
+  "description": "Self-hostable application for editing reference images and creating images, video, and music from one workspace. The MIT-licensed application can run with Docker, and generation uses the metered Ace Data Cloud API.",
+  "description_zh": "可自托管的开源 AI 工作台，支持在同一界面编辑参考图、生成图像、视频与音乐。应用采用 MIT 许可证，可用 Docker 部署，生成请求通过 Ace Data Cloud 按量计费。",
+  "product_type": "app",
+  "category": "ai-image-design",
+  "status": "active",
+  "open_source": true,
+  "license": "MIT",
+  "tags": ["image-editing", "creative-workspace", "self-hosted"],
+  "company": {
+    "name": "Ace Data Cloud",
+    "url": "https://platform.acedata.cloud/"
+  },
+  "sources": [
+    {"url": "https://github.com/AceDataCloud/Nexior", "source_name": "Nexior source and deployment guide"},
+    {"url": "https://docs.acedata.cloud/en/pricing/overview", "source_name": "Ace Data Cloud pricing documentation"}
+  ]
+}
