@@ -21880,7 +21880,9 @@
       "valuation_usd": null,
       "employee_count_range": "1-10",
       "tags": [
-        "Productivity"
+        "Productivity",
+        "Entertainment",
+        "Utilities"
       ],
       "keywords": [
         "AI PPT Maker & Editor - AiPPT",
@@ -348692,7 +348694,8 @@
       "employee_count_range": "11-50",
       "tags": [
         "Reference",
-        "Graphics & Design"
+        "Graphics & Design",
+        "Productivity"
       ],
       "keywords": [
         "InstantTranslator:AI Translate",

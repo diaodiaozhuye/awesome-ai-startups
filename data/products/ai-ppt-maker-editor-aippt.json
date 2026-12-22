@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-02-20",
+    "last_updated": "2026-12-22",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -74,7 +74,7 @@
         "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-02-16"
+        "updated_at": "2026-12-22"
       },
       "supported_languages": {
         "source": "app_store",
@@ -185,10 +185,10 @@
         "updated_at": "2026-02-20"
       },
       "hiring.careers_url": {
-        "source": "llm-batch-combined",
-        "tier": 3,
-        "confidence": 0.5,
-        "updated_at": "2026-02-20"
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-22"
       },
       "modalities": {
         "source": "llm-batch-combined",
@@ -207,6 +207,18 @@
         "tier": 3,
         "confidence": 0.5,
         "updated_at": "2026-02-20"
+      },
+      "pricing.model": {
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-22"
+      },
+      "pricing.has_free_tier": {
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2026-12-22"
       }
     }
   },
@@ -215,6 +227,16 @@
       "url": "https://apps.apple.com/us/app/ai-ppt-maker-editor-aippt/id6751843501?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-02-16"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/goon-ai-character-ai-chat/id6808542323?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-22"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/prompt-x-copy-and-paste/id6753229624?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-22"
     }
   ],
   "company": {
@@ -227,7 +249,9 @@
   },
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/f4/4d/e7f44da6-ed0c-0cec-2745-e550bf489c18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/512x512bb.jpg",
   "tags": [
-    "Productivity"
+    "Productivity",
+    "Entertainment",
+    "Utilities"
   ],
   "supported_languages": [
     "AR",
@@ -260,8 +284,8 @@
   },
   "release_date": "2025-09-10",
   "app_store": {
-    "apple_store_url": "https://apps.apple.com/app/id6751843501",
-    "rating": 0.0
+    "apple_store_url": "https://apps.apple.com/app/id6753229624",
+    "rating": 5.0
   },
   "keywords": [
     "AI PPT Maker & Editor - AiPPT",
@@ -313,7 +337,7 @@
   "api_available": true,
   "hiring": {
     "is_hiring": true,
-    "careers_url": "https://aippt.com/careers",
+    "careers_url": "",
     "tech_stack": [
       "React",
       "Node.js",

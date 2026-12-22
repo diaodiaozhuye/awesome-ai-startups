@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-11-03",
+    "last_updated": "2026-12-22",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -74,7 +74,7 @@
         "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-03-28"
+        "updated_at": "2026-12-22"
       },
       "supported_languages": {
         "source": "app_store",
@@ -231,6 +231,11 @@
       "url": "https://apps.apple.com/us/app/live-translator-ai-translate/id6740606431?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-03-28"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/offline-ai-writing-assistant/id6757650144?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-22"
     }
   ],
   "company": {
@@ -244,7 +249,8 @@
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/f8/a7/11f8a7cc-b84a-bf40-c666-38cf04311e24/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "tags": [
     "Reference",
-    "Graphics & Design"
+    "Graphics & Design",
+    "Productivity"
   ],
   "supported_languages": [
     "AR",
@@ -302,8 +308,8 @@
   },
   "release_date": "2024-08-22",
   "app_store": {
-    "apple_store_url": "https://apps.apple.com/app/id6636468891",
-    "rating": 4.4
+    "apple_store_url": "https://apps.apple.com/app/id6757650144",
+    "rating": 0.0
   },
   "keywords": [
     "InstantTranslator:AI Translate",
