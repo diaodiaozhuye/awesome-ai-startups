@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -68,7 +68,7 @@
         "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-10-20"
+        "updated_at": "2026-12-23"
       },
       "supported_languages": {
         "source": "app_store",
@@ -236,6 +236,11 @@
       "url": "https://apps.apple.com/us/app/pixelup-ai-photo-enhancer-app/id1589599169?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-10-20"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/face-dance-ai-photo-animator/id1589749730?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-23"
     }
   ],
   "company": {
@@ -250,7 +255,8 @@
   "tags": [
     "Productivity",
     "Graphics & Design",
-    "Photo & Video"
+    "Photo & Video",
+    "Entertainment"
   ],
   "supported_languages": [
     "EN",
