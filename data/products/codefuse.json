@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-02-20",
+    "last_updated": "2026-12-24T15:57:21Z",
     "provenance": {
       "name": {
         "source": "ainav",
@@ -230,7 +230,7 @@
   "open_source": false,
   "api_available": true,
   "hiring": {
-    "is_hiring": true,
+    "is_hiring": false,
     "careers_url": "https://antgroup.com/careers",
     "tech_stack": [
       "Python",

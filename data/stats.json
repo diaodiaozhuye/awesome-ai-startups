@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "total_products": 22525,
   "by_category": [
     {
@@ -120,11 +120,11 @@
   "by_status": [
     {
       "label": "active",
-      "count": 22270
+      "count": 22269
     },
     {
       "label": "deprecated",
-      "count": 255
+      "count": 256
     }
   ],
   "by_tag_dimension": {
