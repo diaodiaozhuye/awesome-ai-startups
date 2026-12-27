@@ -43587,7 +43587,7 @@
       "product_type": "app",
       "category": "ai-education",
       "open_source": false,
-      "status": "active",
+      "status": "deprecated",
       "company_name": "Accent Guesser",
       "company_url": "https://accentguesser.ai",
       "country": null,
