@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -241,6 +241,11 @@
       "url": "https://apps.apple.com/us/app/offline-ai-writing-assistant/id6757650144?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-09-09"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/ai-translator-all-translate/id6754571795?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2026-12-30"
     }
   ],
   "company": {
@@ -324,8 +329,8 @@
   },
   "release_date": "2025-02-07",
   "app_store": {
-    "apple_store_url": "https://apps.apple.com/app/id6740606431",
-    "rating": 4.6,
+    "apple_store_url": "https://apps.apple.com/app/id6754571795",
+    "rating": 5.0,
     "google_play_url": "https://play.google.com/store/apps/details?id=com.live.translator.ai",
     "downloads": "1,000,000+"
   },

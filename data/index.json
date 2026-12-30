@@ -4644,7 +4644,7 @@
       "product_type": "app",
       "category": "ai-chatbot-agent",
       "open_source": false,
-      "status": "active",
+      "status": "deprecated",
       "company_name": "A4F - Agents for future",
       "company_url": "https://a4f.ai",
       "country": null,
