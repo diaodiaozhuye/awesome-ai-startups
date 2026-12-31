@@ -1,0 +1,111 @@
+{
+  "slug": "autotouch-ai",
+  "name": "Autotouch AI",
+  "product_url": "https://www.autotouch.ai",
+  "description": "AI-first sales engagement platform for B2B revenue teams with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel email and LinkedIn sequences, a 6-line AI-native parallel dialer, Unified Inbox, 2-way Attio and HubSpot CRM sync, and a remote MCP server.",
+  "product_type": "app",
+  "category": "ai-sales-crm",
+  "status": "active",
+  "meta": {
+    "added_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "provenance": {
+      "name": {
+        "source": "official",
+        "tier": 1,
+        "confidence": 1.0,
+        "updated_at": "2026-12-24"
+      },
+      "product_url": {
+        "source": "official",
+        "tier": 1,
+        "confidence": 1.0,
+        "updated_at": "2026-12-24"
+      },
+      "description": {
+        "source": "official",
+        "tier": 1,
+        "confidence": 1.0,
+        "updated_at": "2026-12-24"
+      },
+      "category": {
+        "source": "official",
+        "tier": 1,
+        "confidence": 1.0,
+        "updated_at": "2026-12-24"
+      }
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.autotouch.ai",
+      "source_name": "official",
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "source_name": "github",
+      "scraped_at": "2026-12-24"
+    }
+  ],
+  "company": {
+    "name": "Autotouch AI",
+    "url": "https://www.autotouch.ai",
+    "website": "https://www.autotouch.ai",
+    "founded_year": 2024,
+    "headquarters": "New York, NY, USA",
+    "linkedin": "https://www.linkedin.com/company/autotouch-ai/",
+    "github": "https://github.com/Autotouch-AI",
+    "description": "AI-first B2B outbound sales engagement platform built in New York (founded June 2024)."
+  },
+  "icon_url": "https://icons.duckduckgo.com/ip3/autotouch.ai.ico",
+  "sub_category": "ai sales engagement",
+  "tags": [
+    "AI Sales",
+    "AI Agent",
+    "Outbound Automation",
+    "Parallel Dialer",
+    "MCP Server",
+    "CRM Sync"
+  ],
+  "keywords": [
+    "AI Sales Engagement",
+    "Account Research",
+    "Waterfall Enrichment",
+    "Parallel Dialer",
+    "LinkedIn Sequencing",
+    "HubSpot Sync",
+    "Attio Sync",
+    "MCP"
+  ],
+  "pricing": {
+    "model": "subscription",
+    "has_free_tier": true,
+    "starting_price": "$299/mo"
+  },
+  "open_source": false,
+  "platforms": [
+    "web",
+    "api",
+    "mcp"
+  ],
+  "target_audience": [
+    "sales-teams",
+    "revops",
+    "founders",
+    "b2b-saas"
+  ],
+  "use_cases": [
+    "account-discovery",
+    "lead-enrichment",
+    "outbound-sequencing",
+    "parallel-dialing",
+    "crm-sync",
+    "mcp-integration"
+  ],
+  "api_available": true,
+  "modalities": [
+    "text",
+    "audio"
+  ]
+}
