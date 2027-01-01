@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2026-02-20",
+    "last_updated": "2027-01-01",
     "provenance": {
       "name": {
         "source": "app_store",
@@ -74,7 +74,7 @@
         "source": "app_store",
         "tier": 2,
         "confidence": 0.75,
-        "updated_at": "2026-02-16"
+        "updated_at": "2027-01-01"
       },
       "supported_languages": {
         "source": "app_store",
@@ -197,10 +197,10 @@
         "updated_at": "2026-02-20"
       },
       "hiring.careers_url": {
-        "source": "llm-batch-combined",
-        "tier": 3,
-        "confidence": 0.5,
-        "updated_at": "2026-02-20"
+        "source": "app_store",
+        "tier": 2,
+        "confidence": 0.75,
+        "updated_at": "2027-01-01"
       },
       "modalities": {
         "source": "llm-batch-combined",
@@ -227,6 +227,11 @@
       "url": "https://apps.apple.com/us/app/anime-art-ai-art-generator/id6444115499?uo=4",
       "source_name": "app_store",
       "scraped_at": "2026-02-16"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/offline-ai-writing-assistant/id6757650144?uo=4",
+      "source_name": "app_store",
+      "scraped_at": "2027-01-01"
     }
   ],
   "company": {
@@ -239,7 +244,8 @@
   },
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/fe/dc/8efedc1b-a9e9-d829-2c33-db2b0379c60b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "tags": [
-    "Graphics & Design"
+    "Graphics & Design",
+    "Productivity"
   ],
   "supported_languages": [
     "EN",
@@ -257,8 +263,8 @@
   },
   "release_date": "2022-11-23",
   "app_store": {
-    "apple_store_url": "https://apps.apple.com/app/id6444115499",
-    "rating": 4.3
+    "apple_store_url": "https://apps.apple.com/app/id6757650144",
+    "rating": 0.0
   },
   "keywords": [
     "Anime Art - AI Art Generator",
