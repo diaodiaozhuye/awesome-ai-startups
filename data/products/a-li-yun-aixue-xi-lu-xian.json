@@ -8,7 +8,7 @@
   "status": "active",
   "meta": {
     "added_date": "2026-02-16",
-    "last_updated": "2027-01-01T16:23:45Z",
+    "last_updated": "2027-01-02T15:06:19Z",
     "provenance": {
       "name": {
         "source": "aibot",
@@ -173,9 +173,9 @@
         "updated_at": "2026-02-20"
       }
     },
-    "url_consecutive_failures": 1,
-    "url_status": 0,
-    "url_last_checked": "2027-01-01T16:23:45Z"
+    "url_consecutive_failures": 0,
+    "url_status": 200,
+    "url_last_checked": "2027-01-02T15:06:19Z"
   },
   "sources": [
     {

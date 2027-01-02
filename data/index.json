@@ -49319,7 +49319,7 @@
       "product_type": "app",
       "category": "ai-productivity",
       "open_source": false,
-      "status": "active",
+      "status": "deprecated",
       "company_name": "AgentRunner",
       "company_url": "https://agentrunner.com",
       "country": null,
